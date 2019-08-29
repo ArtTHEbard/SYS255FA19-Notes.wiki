@@ -1,0 +1,1 @@
+The default gateway acts as a gate between a LAN comprised of private IP addresses and the outside of that LAN.  This role can be taken up by a Router, VM or other device that can support two simultaneous network connections.
