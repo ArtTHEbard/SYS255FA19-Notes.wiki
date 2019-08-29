@@ -10,4 +10,6 @@
 * I had a major issue during this lab is regards to virtual cable management.  I had mixed my interfaces for the LAN and the WAN in the firewall configuration, and because of this, I was unable to connect to the firewall from the workstation. 
 
 **Topics for further Research**
-* 
+
+[Default Gateway](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/Default-Gateway)
+
