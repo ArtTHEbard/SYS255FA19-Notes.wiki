@@ -13,4 +13,4 @@
 
 3. **Setting up a search**: When Wireshark is opened, the current data traffic interfaces are shown. Any of the connected data ports are able to be selected to be monitored. The scan can be started by clicking the blue shark fin in the taskbar, and stopped with the red square. 
 
-4. Analysis Menus: 
+4. Analysis Menus: Once a packet is selected for analysis, there are many options available to learn more about that packet.
