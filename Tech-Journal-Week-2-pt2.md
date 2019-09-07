@@ -1,4 +1,4 @@
-**WireShark Traffic Capture**
+**WireShark Traffic Capture: An Overview**
 
 1. Protocols and colors: All of the traffic in Wireshark is color coded. A few exxamples of this are:
 *DNS = blue
