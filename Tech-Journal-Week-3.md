@@ -6,5 +6,7 @@
 * Following confirmation that DHCP had been seamlessly added into my network, I pursued a SSH connection to my DHCP server from AD01. To do this, I navigated to 'Manage optional features' and installed OpenSSH server. In the Powershell CLI, I used the command 'ssh samjohnson-adm@dhcp01-sam' to remote login into my Dhcp server. I used command such as (pwd, cd, cd.., ls -l, ls -la, man, mkdir, sudo -i, and history) through ssh to navigate around my dhcp server from my AD01 VM. 
 
 **Addition Resources**
+
 *[DHCP](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/DHCP)
+
 *[SSH](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/SSH)
