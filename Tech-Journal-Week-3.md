@@ -7,4 +7,4 @@
 
 **Addition Resources**
 *[DHCP](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/DHCP)
-*[SSH}(https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/SSH)
+*[SSH](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/SSH)
