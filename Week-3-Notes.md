@@ -1,4 +1,4 @@
-**LINUX:**
+# **LINUX:**
 * Operating system created in 1991 by Linus Torvalds.
 * Stands for Linus' UNIX. Based on/Upgrade UNIX.
 * Is just a kernel; runs multitasking, manages hardware, allocates memory, enables apps to run.
@@ -12,28 +12,28 @@
 * **SUSE**: European Linux
 * 
 
-**Linux Succeeded because:**
+### **Linux Succeeded because:**
 * It was free, open source, customization,and frequent updates.
 
-**Role of the OS**
+## **Role of the OS**
 * Application Platform
 * Hardware Moderator 
 * Data Storage
 * Security
 * Connectivity
 
-**Roles of Linux**
+## **Roles of Linux**
 * Server (NFS, OpenSSH, HTTPS, NIS, Kerberos, DNS...)
 * Network Appliance (Firewall, IDS)
 * Desktop (Gnome, Cinnamon, XFCE, KDE)
 
-**Components of Linux**
+## **Components of Linux**
 * The Kernel
 * Libraries (/etc, /var, /dev, /home, /bin)
 * Utilities
 * User Interface
 
-**Open Source Tech**
+### **Open Source Tech**
 * Open source is a collab within a community on a software project.
 * Can also apply to the popular movement of individuals or companies that seek to put such software into mainstream usage.
 
