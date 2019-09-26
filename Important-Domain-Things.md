@@ -17,8 +17,8 @@ Building Own:
 2. VM2: Wks01
   * Nic1 = LAN on Local Vm Net
 3. Vm3: windows server.
-  *LAN
+  * LAN
 4. VM4: Cent(dhcp) 
-  *LAN 
+  * LAN 
 
 
