@@ -7,6 +7,7 @@ DC: 10.0.5.5
 DHCP: 10.0.5.3
 DNS: 10.0.5.2
 WKST: DHCP
+DNS: 10.0.5.2
 
 Building Own:
 * CentOS
