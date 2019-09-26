@@ -1,2 +1,2 @@
 ## **ADDS & Group Policy Lab**
-*
+* In this lab, I used AD and Group policy to configure rules for my domain. I first created OUs for Accounts, Computers, and Groups in my AD, and created three users. I also created a custom security group. I assigned the users to the groups in the groups properties page. I then created a User GPO to change the wallpaper, and applied it to Two of the Three users. My next goal was to create a computer GPO, which disabled the showing of previous logged on users.  I created both of these GPOs using the GPO editor and linked then to the respective folders. I used the commands gpundate to update the group policies, and gpresult /r to list out the GPOs currently applied to the machine and User.
