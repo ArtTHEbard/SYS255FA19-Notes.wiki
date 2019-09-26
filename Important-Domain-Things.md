@@ -24,4 +24,15 @@ Building Own:
 4. VM4: Cent(dhcp) 
   * LAN 
 
+### Tips
+* Allow RFC 1918 on OpnSense
+* DHCP and ADDS can be built in parallel
+* In ALL cases, subnet is 255.255.255.0
+* 10.0.5.x/24 for network
+* systemctl restart service
+* firewall-cmd permanent and reload
+* Make sure vShphere cabling is correct
+* Close all windows ip config windows for effects to take
+* PTR records, refresh the page. 
+
 
