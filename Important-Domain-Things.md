@@ -2,9 +2,11 @@ Domain: samjohnson.local
 Admin User : sam.johnson-adm
 User: sam.johnson
 
-DC: 10.0.5.0
+LAN: 10.0.5.0
+DC: 10.0.5.5
 DHCP: 10.0.5.3
 DNS: 10.0.5.2
+WKST: DHCP
 
 Building Own:
 * CentOS
