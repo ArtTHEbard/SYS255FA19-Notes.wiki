@@ -11,5 +11,5 @@ DNS: 10.0.5.2
 * Set up DHCP and ADDS
   * [DHCP](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/Tech-Journal-Week-3)
   * [Configure DHCP](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/Tech-Journal-Week-4)
-  * [ADDS](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/Tech-Journal-Week-2)
+  * [ADDS & DNS](https://github.com/ArtTHEbard/SYS255FA19-Notes/wiki/Tech-Journal-Week-2)
 ## **Configure and Network WRKST**
