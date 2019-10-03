@@ -27,6 +27,17 @@
 * Do not enable a LAN DHCP Server
 * Do not revert to HTTP
 
+### **GUI**
+* The following are screens where you need to change the default.
+* System Wizard: General Information
+* Hostname: fw1-yourname
+* Domain: yourname.local
+* System Wizard:  Configure WAN Interface
+* RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+* System Wizard:  Set Root Password
+* Up to you.  If you set it you need to remember it.
+
+
 
 **Issues**
 * I had a major issue during this lab is regards to virtual cable management.  I had mixed my interfaces for the LAN and the WAN in the firewall configuration, and because of this, I was unable to connect to the firewall from the workstation. 
