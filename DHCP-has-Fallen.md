@@ -6,4 +6,4 @@
 * I configured the New DHCP server to act the same as my old DHCP server.
   * IP range: 10.0.5.100-150
   * Lease time: 1 week
-  *
+ 
