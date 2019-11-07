@@ -2,4 +2,4 @@ https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mys
 
 https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7
 
-https://www.ionos.com/community/hosting/php/upgrade-php-from-54-to-70-on-a-centos-7-cloud-server/
+https://www.tecmint.com/install-php-7-in-centos-7/
