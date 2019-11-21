@@ -15,3 +15,6 @@
   * Adjust firewall rules
   * copy files
   * If you can do it by hand, you can do it with Ansible
+
+## Lab
+* 
